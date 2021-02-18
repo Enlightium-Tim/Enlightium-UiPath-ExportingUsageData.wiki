@@ -1,1 +1,3 @@
 1. I followed [this guide from UiPath's Documentation](https://docs.uipath.com/marketplace/docs/slack-setup#section-1-create-a-slack-app) when setting up the Slack App (Note for Tim: I think this is similar to the Applications that you can create within the Discord Developer Portal)
+2. After the link #1, I referred to [this Documentation titled "Quickstarts"](https://docs.uipath.com/marketplace/docs/slack-quickstarts)
+3. After the link #1, I also referred to [this Documentation titled "Activities"](https://docs.uipath.com/marketplace/docs/slack-activities)
